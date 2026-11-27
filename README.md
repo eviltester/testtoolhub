@@ -27,6 +27,11 @@ https://en.wikipedia.org/wiki/MIT_License
 - Binary Chop - a support tool for performing binary chops **New in 1.3**
 - Config - configure parts of the tool **New in 1.3**
 
+For web testing, use these Chrome extensions in place of the corresponding Test Tool Hub features. The extensions are more up to date and actively maintained.
+
+- [CounterString Chrome extension](https://github.com/eviltester/counterstringjs) provides the CounterStrings, Strings, Typer, and Binary Chop functionality.
+- [Observatron Chrome extension](https://github.com/eviltester/observatron) includes the HTML Comments check and additional tools for exploratory testing.
+
 ## CounterStrings
 
 Type in the `Length:` of counterstring.
